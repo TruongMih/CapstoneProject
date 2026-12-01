@@ -1,0 +1,7 @@
+CREATE TABLE banners(
+    id SERIAL PRIMARY KEY,
+    image_url TEXT NOT NULL,
+    cloundinary_public_id TEXT NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+)
